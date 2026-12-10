@@ -28,10 +28,12 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 3.2. Yayın; Tropikal Kelebek Bahçesinin kuruluş amacı, ekolojik önemi, ziyaretçi bilgileri ve İdarenin çevre ve iklim alanındaki çalışmalarının kamuoyuna aktarılmasını kapsar.
 
+3.3. A Haber televizyon kanalında yayın yapılması, yayın akışına içerik alınması ve kanalın yayın kuşaklarında canlı bağlantı gerçekleştirilmesi hakkı münhasıran kanalın yayın lisansı sahibi şirkete ait olup bu hizmet başka bir gerçek veya tüzel kişi tarafından sağlanamamaktadır. Bu nedenle iş, kanalın yayın lisansı sahibi şirketinden doğrudan temin usulüyle alınacaktır.
+
 ## MADDE 4 – TANIMLAR
 
 - **İdare:** Selçuklu Belediye Başkanlığı
-- **Yüklenici:** Bu iş kapsamında hizmeti sunacak olan A Haber yayın hizmet sağlayıcısı / yetkili temsilcisi.
+- **Yüklenici:** A Haber televizyon kanalının yayın lisansı sahibi olan [şirket unvanı] (yayın hizmet sağlayıcı kuruluş).
 - **Belediye Başkanı:** Selçuklu Belediye Başkanı.
 - **Canlı Bağlantı:** Yayın alanından eş zamanlı olarak kanala aktarılan görüntülü ve sesli yayın.
 - **Kontrol Teşkilatı / Muayene ve Kabul Komisyonu:** İdare tarafından işin denetimi ve kabulü için görevlendirilen personel.
@@ -103,6 +105,8 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 8.8. İş kapsamında edinilen bilgileri İdarenin izni olmaksızın üçüncü kişilerle paylaşmamak.
 
+8.9. A Haber kanalının yayın lisansı sahibi olduğunu gösteren Radyo ve Televizyon Üst Kurulu (RTÜK) yayın lisansı belgesinin bir örneğini ve hizmetin münhasıran kendisi tarafından sunulabildiğine dair yazısını İdareye sunmak.
+
 ## MADDE 9 – İDARENİN YÜKÜMLÜLÜKLERİ
 
 9.1. Belediye Başkanının belirlenen tarih ve saatte yayın noktasında hazır bulunmasını sağlamak.
@@ -141,7 +145,7 @@ Doğal afetler, olağanüstü hâl, alan güvenliği nedeniyle yetkili makamlarc
 
 ## MADDE 14 – DİĞER HUSUSLAR
 
-14.1. Bu iş, 4734 sayılı Kamu İhale Kanunu'nun 22/d maddesi kapsamında doğrudan temin usulü ile gerçekleştirilecektir. Bu şartnamede hüküm bulunmayan hâllerde 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu ve ilgili mevzuat hükümleri uygulanır.
+14.1. Bu iş, 4734 sayılı Kamu İhale Kanunu'nun 22 nci maddesinin (b) bendi ("Sadece gerçek veya tüzel tek kişinin ihtiyaç ile ilgili özel bir hakka sahip olması") kapsamında, doğrudan temin usulü ile kanalın yayın lisansı sahibi şirketinden gerçekleştirilecektir. Bu şartnamede hüküm bulunmayan hâllerde 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu ve ilgili mevzuat hükümleri uygulanır.
 
 14.2. Uyuşmazlıkların çözümünde Konya Mahkemeleri ve İcra Daireleri yetkilidir.
 
