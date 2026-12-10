@@ -145,7 +145,7 @@ Doğal afetler, olağanüstü hâl, alan güvenliği nedeniyle yetkili makamlarc
 
 14.2. Uyuşmazlıkların çözümünde Konya Mahkemeleri ve İcra Daireleri yetkilidir.
 
-14.3. Bu şartname [14] maddeden ibaret olup Yüklenici tarafından okunup kabul edilmiştir.
+14.3. Bu şartname 14 (on dört) maddeden ibaret olup Yüklenici tarafından okunup kabul edilmiştir.
 
 ---
 
