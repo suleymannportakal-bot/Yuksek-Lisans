@@ -12,8 +12,8 @@
 
 | | |
 |---|---|
-| İdarenin adı | [……… Belediye Başkanlığı] |
-| İhtiyaç sahibi birim | [Basın Yayın ve Halkla İlişkiler Müdürlüğü] |
+| İdarenin adı | Selçuklu Belediye Başkanlığı |
+| İhtiyaç sahibi birim | Basın Yayın ve Halkla İlişkiler Müdürlüğü |
 | Adres | [………] |
 | Telefon / E-posta | [………] |
 | İlgili personel | [Adı Soyadı – Unvanı] |
@@ -30,22 +30,21 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 ## MADDE 4 – TANIMLAR
 
-- **İdare:** [……… Belediye Başkanlığı]
+- **İdare:** Selçuklu Belediye Başkanlığı
 - **Yüklenici:** Bu iş kapsamında hizmeti sunacak olan A Haber yayın hizmet sağlayıcısı / yetkili temsilcisi.
+- **Belediye Başkanı:** Selçuklu Belediye Başkanı.
 - **Canlı Bağlantı:** Yayın alanından eş zamanlı olarak kanala aktarılan görüntülü ve sesli yayın.
 - **Kontrol Teşkilatı / Muayene ve Kabul Komisyonu:** İdare tarafından işin denetimi ve kabulü için görevlendirilen personel.
 
 ## MADDE 5 – İŞİN YERİ, TARİHİ VE SÜRESİ
 
-5.1. **Yayın yeri:** COP31 konferans alanı – Tropikal Kelebek Bahçesi, [il/ilçe, adres].
+5.1. **Yayın yeri:** COP31 konferans alanında Selçuklu Belediyesi tarafından hizmete sunulan Tropikal Kelebek Bahçesi, Antalya [konferans alanı / adres].
 
-5.2. **Yayın tarihi:** [../../2026] (Kesin tarih ve saat, yayın tarihinden en az [3] gün önce taraflarca yazılı olarak teyit edilir.)
+5.2. **Yayın tarihi:** 17 Kasım 2026.
 
-5.3. **Yayın kuşağı / saati:** [……… programı / ……… haber bülteni, saat ..:..]
+5.3. **Yayın kuşağı:** A Haber gün ortası haber kuşakları. Bağlantının kesin saati, yayın akışına göre yayından en az 1 (bir) gün önce taraflarca yazılı olarak (e-posta dahil) teyit edilir.
 
-5.4. **Canlı bağlantı süresi:** En az [10] dakika kesintisiz canlı bağlantı.
-
-5.5. **Ek yayınlar (varsa):** [Bağlantı öncesi tanıtım anonsu / bant haber / sosyal medya ve dijital platformlarda paylaşım: ……… adet]
+5.4. **Canlı bağlantı süresi:** En az 6 (altı), en fazla 10 (on) dakika kesintisiz canlı bağlantı.
 
 ## MADDE 6 – TEKNİK ÖZELLİKLER VE YAYIN GEREKLİLİKLERİ
 
@@ -58,7 +57,7 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 - İletimin kesilmesine karşı yedek iletim hattı/cihazı.
 
 **b) Çekim ekipmanı**
-- En az [2] adet profesyonel yayın kamerası ve tripod,
+- En az 2 (iki) adet profesyonel yayın kamerası ve tripod,
 - Kablosuz yaka mikrofonu (en az 2 adet) ve el mikrofonu,
 - Muhabir ve konuk için kulak içi dönüş (IFB) sistemi,
 - Kelebek bahçesinin iç ortam (nem, sıcaklık, düşük ışık) koşullarına uygun LED ışık seti,
@@ -66,7 +65,7 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 **c) Personel**
 - Muhabir / sunucu,
-- Kameraman (en az [2] kişi),
+- Kameraman (en az 2 kişi),
 - Yayın / iletim teknisyeni,
 - Saha prodüktörü veya koordinatör.
 
@@ -80,7 +79,7 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 ## MADDE 7 – ALAN ERİŞİMİ VE GÜVENLİK
 
-7.1. COP31 alanına giriş için gerekli akreditasyon işlemlerine ilişkin personel ve araç bilgileri, Yüklenici tarafından yayından en az [7] gün önce İdareye yazılı olarak bildirilecektir. İdare, akreditasyon sürecinde ilgili kurumlarla koordinasyonu sağlar.
+7.1. COP31 alanına giriş için gerekli akreditasyon işlemlerine ilişkin personel ve araç bilgileri, Yüklenici tarafından yayından en az 3 (üç) gün önce İdareye yazılı olarak bildirilecektir. İdare, akreditasyon sürecinde ilgili kurumlarla koordinasyonu sağlar.
 
 7.2. Yüklenici personeli, konferans alanının güvenlik kurallarına, BM ve organizasyon komitesinin alan kurallarına ve İdarenin talimatlarına uyacaktır.
 
@@ -94,7 +93,7 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 8.3. Yayın öncesinde İdare ile ön görüşme (keşif) yapmak; çekim noktalarını ve yayın akışını İdare ile birlikte belirlemek.
 
-8.4. Yayının tamamının yüksek çözünürlüklü kaydını, yayından itibaren en geç [3] iş günü içinde dijital ortamda (dosya transferi veya harici bellek) İdareye teslim etmek. İdare bu kayıtları kendi kurumsal kanallarında kaynak göstererek kullanabilir.
+8.4. Yayının tamamının yüksek çözünürlüklü kaydını, yayından itibaren en geç 3 (üç) iş günü içinde dijital ortamda (dosya transferi veya harici bellek) İdareye teslim etmek. İdare bu kayıtları kendi kurumsal kanallarında kaynak göstererek kullanabilir.
 
 8.5. Yayının gerçekleştiğini gösteren yayın raporunu / yayın akış belgesini (kanal adı, tarih, saat, süre bilgilerini içeren) faturası ile birlikte İdareye sunmak.
 
@@ -118,11 +117,11 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 10.1. İş, İdare tarafından görevlendirilen muayene ve kabul komisyonu tarafından; yayın kaydı, yayın raporu ve bu şartnamede belirtilen niteliklere uygunluk esas alınarak kabul edilir.
 
-10.2. Yayının şartnamede belirtilen süreden kısa gerçekleşmesi, teknik kalitesinin yayın standartlarının altında olması veya Yükleniciden kaynaklanan sebeplerle yapılmaması hâlinde iş kabul edilmez veya Madde 12 hükümleri uygulanır.
+10.2. Yayının Madde 5.4'te belirtilen asgari süreden (6 dakika) kısa gerçekleşmesi, teknik kalitesinin yayın standartlarının altında olması veya Yükleniciden kaynaklanan sebeplerle yapılmaması hâlinde iş kabul edilmez veya Madde 12 hükümleri uygulanır.
 
 ## MADDE 11 – ÖDEME
 
-11.1. Ödeme, işin tamamlanması ve muayene-kabul işlemlerinin sonuçlanmasından sonra, Yüklenicinin faturası ve Madde 8.4–8.5'te belirtilen belgelerin teslimini müteakip [30] gün içinde yapılır.
+11.1. Ödeme, işin tamamlanması ve muayene-kabul işlemlerinin sonuçlanmasından sonra, Yüklenicinin faturası ve Madde 8.4–8.5'te belirtilen belgelerin teslimini müteakip 30 (otuz) gün içinde yapılır.
 
 11.2. Avans verilmeyecektir. Fiyat farkı ödenmeyecektir.
 
@@ -132,9 +131,9 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 12.1. Canlı bağlantının Yükleniciden kaynaklanan bir nedenle belirlenen tarih ve saatte yapılmaması hâlinde İdare, sözleşmeyi feshetmeye ve ödeme yapmamaya yetkilidir.
 
-12.2. Yayın süresinin Madde 5.4'te belirtilen süreden kısa olması hâlinde, eksik süreye isabet eden bedel ayrıca [%…] oranında ceza uygulanarak hakedişten kesilir.
+12.2. Canlı bağlantı süresinin Madde 5.4'te belirtilen asgari süreden (6 dakika) kısa olması hâlinde, eksik süreye isabet eden bedel hakedişten kesilir; ayrıca sözleşme bedelinin [%…] oranında ceza uygulanır.
 
-12.3. Kayıtların Madde 8.4'te belirtilen sürede teslim edilmemesi hâlinde, geciken her gün için sözleşme bedelinin [%0,…]'i oranında gecikme cezası uygulanır.
+12.3. Kayıtların Madde 8.4'te belirtilen sürede teslim edilmemesi hâlinde, geciken her gün için sözleşme bedelinin binde 1 (%0,1)'i oranında gecikme cezası uygulanır.
 
 ## MADDE 13 – MÜCBİR SEBEPLER
 
@@ -142,9 +141,9 @@ Doğal afetler, olağanüstü hâl, alan güvenliği nedeniyle yetkili makamlarc
 
 ## MADDE 14 – DİĞER HUSUSLAR
 
-14.1. Bu şartnamede hüküm bulunmayan hâllerde [4734 sayılı Kamu İhale Kanunu / 22-d maddesi kapsamında doğrudan temin], 4735 sayılı Kamu İhale Sözleşmeleri Kanunu ve ilgili mevzuat hükümleri uygulanır.
+14.1. Bu iş, 4734 sayılı Kamu İhale Kanunu'nun 22/d maddesi kapsamında doğrudan temin usulü ile gerçekleştirilecektir. Bu şartnamede hüküm bulunmayan hâllerde 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu ve ilgili mevzuat hükümleri uygulanır.
 
-14.2. Uyuşmazlıkların çözümünde [………] Mahkemeleri ve İcra Daireleri yetkilidir.
+14.2. Uyuşmazlıkların çözümünde Konya Mahkemeleri ve İcra Daireleri yetkilidir.
 
 14.3. Bu şartname [14] maddeden ibaret olup Yüklenici tarafından okunup kabul edilmiştir.
 
