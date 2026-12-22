@@ -101,7 +101,7 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 ## MADDE 8 – ÖDEME
 
-8.1. Ödeme, işin tamamlanması ve muayene-kabul işlemlerinin sonuçlanmasından sonra, Yüklenicinin faturası ve Madde 6.4–6.5'te belirtilen belgelerin teslimini müteakip 30 (otuz) gün içinde yapılır.
+8.1. Ödeme, işin tamamlanmasından sonra, Yüklenicinin faturası ve Madde 6.4–6.5'te belirtilen belgelerin teslimini müteakip 30 (otuz) gün içinde yapılır.
 
 8.2. Avans verilmeyecektir. Fiyat farkı ödenmeyecektir.
 
@@ -109,7 +109,7 @@ Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) 31. 
 
 ## MADDE 9 – MÜCBİR SEBEPLER
 
-Doğal afetler, olağanüstü hâl, alan güvenliği nedeniyle yetkili makamlarca getirilen erişim kısıtlamaları, yayını zorunlu kılan olağanüstü gündem değişiklikleri gibi tarafların kontrolü dışındaki durumlarda, taraflar karşılıklı mutabakatla yeni bir yayın tarihi belirler. Bu durumlarda cezai şart uygulanmaz.
+Doğal afetler, olağanüstü hâl, alan güvenliği nedeniyle yetkili makamlarca getirilen erişim kısıtlamaları, yayını zorunlu kılan olağanüstü gündem değişiklikleri gibi tarafların kontrolü dışındaki durumlarda, taraflar karşılıklı mutabakatla yeni bir yayın tarihi belirler.
 
 ## MADDE 10 – DİĞER HUSUSLAR
 
